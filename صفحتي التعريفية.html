@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صفحتي التعريفية</title>
+<meta name="claude:search" content="صفحة تعريفية بحسابات السوشيال ميديا وبيانات التواصل، مع ثيمات وأشكال عرض وبانر. صاحب الصفحة فقط يعدّلها. تشبه Linktree وبطاقة NFC الرقمية.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+body{margin:0;font-family:Tajawal,Tahoma,sans-serif;background:var(--bg);color:var(--fg);min-height:100vh}
+body,body[data-t=nile]{--bg:#e8f1f2;--card:#fff;--fg:#0c2b36;--ac:#0f7c8c;--on:#fff}
+body[data-t=night]{--bg:#141a33;--card:#222b4f;--fg:#eef0ff;--ac:#ffc857;--on:#141a33}
+body[data-t=rose]{--bg:#fbe9ef;--card:#fff;--fg:#43142a;--ac:#b8285f;--on:#fff}
+body[data-t=olive]{--bg:#23291c;--card:#343d29;--fg:#f1f4e6;--ac:#b9d36c;--on:#23291c}
+body[data-t=sea]{--bg:#062c43;--card:#0b4266;--fg:#eaf6ff;--ac:#4fd1e8;--on:#062c43}
+body[data-t=violet]{--bg:#f0ebfb;--card:#fff;--fg:#24124d;--ac:#6537c9;--on:#fff}
+body[data-t=black]{--bg:#000;--card:#1c1c1c;--fg:#fff;--ac:#e8b923;--on:#000}
+body[data-t=white]{--bg:#fff;--card:#f2f2f2;--fg:#111;--ac:#222;--on:#fff}
+body.glass{background:radial-gradient(circle at 10% 15%,var(--ac),transparent 45%),radial-gradient(circle at 95% 55%,#c05cff99,transparent 45%),radial-gradient(circle at 20% 95%,#ff8a5c99,transparent 45%),var(--bg) fixed}
+body.glass #links a,body.glass input,body.glass select,body.glass #form{background:color-mix(in srgb,var(--card) 45%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #ffffff80;box-shadow:0 8px 24px #0002}
+body.glass #links a{border-radius:20px}
+body.glass #links a,body.glass #form{-webkit-backdrop-filter:blur(var(--blur,16px)) saturate(170%);backdrop-filter:blur(var(--blur,16px)) saturate(170%);background:linear-gradient(135deg,color-mix(in srgb,var(--card) 65%,transparent),color-mix(in srgb,var(--card) 28%,transparent));border:1px solid #ffffff40;border-top-color:#ffffffb0;box-shadow:inset 0 1px 0 #ffffff50,0 10px 30px #00000026}
+body.glass #links a{transition:transform .15s}
+body.glass #links a:active{transform:scale(.98)}
+body.glass #avatar{border-color:#ffffffa0;box-shadow:0 8px 28px #0004}
+body.glass #links.pills a{border-radius:99px}
+body.glass #form{padding:12px;border-radius:20px}
+body[data-t=sunset]{--bg:#3b1530;--card:#5a2147;--fg:#fff1e8;--ac:#ff9a62;--on:#3b1530}
+body[data-t=mint]{--bg:#e4f7ee;--card:#fff;--fg:#0d3a2a;--ac:#12805c;--on:#fff}
+body[data-t=coffee]{--bg:#2b1d17;--card:#412d24;--fg:#f7ebe0;--ac:#d9a066;--on:#2b1d17}
+body[data-t=sky]{--bg:#e6f2ff;--card:#fff;--fg:#0b2545;--ac:#1565d8;--on:#fff}
+body[data-t=ruby]{--bg:#2a0710;--card:#47101d;--fg:#ffeef0;--ac:#ff5c72;--on:#2a0710}
+body[data-t=sand]{--bg:#f3e6c8;--card:#fff8e8;--fg:#3a2c10;--ac:#8a6212;--on:#fff}
+body[data-t=neon]{--bg:#12002b;--card:#24084d;--fg:#f4eaff;--ac:#ff4fd8;--on:#12002b}
+body[data-t=silver]{--bg:#d9dee5;--card:#f4f6f8;--fg:#1c2530;--ac:#47586e;--on:#fff}
+body[data-t=husband]{--bg:#0e1b2c;--card:#1a2d47;--fg:#f3efe4;--ac:#c9a45c;--on:#0e1b2c}
+body[data-t=husband] #banner{border-bottom:4px double #f3efe4}
+body[data-t=husband] #avatar{border-color:#c9a45c}
+main{max-width:460px;margin:auto;padding:16px}
+#banner{background:var(--ac);color:var(--on);border-radius:24px 24px 4px 4px;padding:44px 20px 20px;font-size:1.3rem;font-weight:700;min-height:120px}
+h1{margin:16px 0 4px;font-size:2.2rem;font-weight:900}
+p{line-height:1.7;margin:6px 0}
+#links{display:grid;gap:10px;margin:20px 0}
+#links.grid{grid-template-columns:1fr 1fr}
+#links a{background:var(--card);color:var(--fg);text-decoration:none;padding:16px;border-radius:14px;font-weight:700;overflow-wrap:anywhere;border-inline-start:6px solid var(--ac)}
+#links.grid a{text-align:center;border:0;border-bottom:6px solid var(--ac);padding:28px 8px}
+#links.pills a{border:2px solid var(--ac);border-radius:99px;text-align:center;background:none}
+button,input,select,textarea{font:inherit;border-radius:10px;padding:10px 12px}
+button{background:var(--ac);color:var(--on);border:0;font-weight:700;cursor:pointer}
+input,select,textarea{width:100%;background:var(--card);color:var(--fg);border:1px solid var(--ac);margin-top:4px}
+label{display:block;margin-top:12px}
+[hidden]{display:none!important}
+#banner{position:relative;overflow:hidden;display:flex;align-items:flex-end;background-size:cover;background-position:center}
+#banner.s{min-height:90px;padding-top:20px}#banner.l{min-height:220px}
+#banner.img{text-shadow:0 1px 6px #000;color:#fff;align-items:center;border-radius:24px 24px 0 0}
+#banner.img{background-color:transparent!important;border:0!important}
+#banner.img::before{content:"";position:absolute;inset:0;background:var(--img) center/cover;-webkit-mask-image:linear-gradient(#000 35%,#000c 55%,#0006 75%,#0000);mask-image:linear-gradient(#000 35%,#000c 55%,#0006 75%,#0000)}
+#banner span{position:relative;z-index:1}
+#avatar{display:block;position:relative;z-index:2;width:112px;height:112px;object-fit:cover;border-radius:50%;border:4px solid var(--bg);margin:-48px auto 0}
+#vname,#vbio{text-align:center}
+#avatar.rounded{border-radius:28px}#avatar.square{border-radius:6px}
+#avatar.big{width:150px;height:150px;margin-top:-64px}#avatar.small{width:88px;height:88px;margin-top:-38px}
+#avatar.gold{border-color:#e8b923}
+#avatar.theme{border-color:var(--ac)}
+#avatar.story{border-color:transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(45deg,#fa7e1e,#d62976,#4f5bd5) border-box;padding:3px}
+body.glass #avatar.story{border-color:transparent}
+#banner.move span{display:inline-block;animation:m 5s ease-in-out infinite alternate}
+@keyframes m{from{transform:translateX(0)}to{transform:translateX(-30px)}}
+@media (prefers-reduced-motion:reduce){#banner.move span{animation:none}}
+.ic{display:inline-grid;place-items:center;width:38px;height:38px;margin-inline-end:10px;background:var(--ac);color:var(--on);border-radius:50%;font-weight:900;vertical-align:middle}
+.ic.rounded{border-radius:11px}.ic.square{border-radius:0}
+.ic.diamond{border-radius:0;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.ic.hex{border-radius:0;clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%)}
+#links.grid .ic{display:grid;margin:0 auto 8px}
+.ic{width:44px;height:44px;font-size:1.3rem;background-image:linear-gradient(145deg,#ffffff55,#0000 55%,#0003)}
+.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic.leaf{border-radius:50% 6px}
+.ic.drop{border-radius:50% 50% 6px 50%}
+#status{min-height:1.6em}
+</style>
+</head>
+<body data-t="nile">
+<main>
+<div id="banner"></div>
+<img id="avatar" alt="صورة البروفيل" hidden>
+<h1 id="vname"></h1>
+<p id="vbio"></p>
+<div id="links"></div>
+<p id="status" role="status">جاري التحميل…</p>
+<button id="edit" hidden>تعديل صفحتي</button>
+<form id="form" hidden>
+<div id="fields"></div>
+<label>الثيم<select name="theme"><option value="nile">نيلي</option><option value="night">ليلي</option><option value="rose">وردي</option><option value="olive">زيتوني</option><option value="sea">بحري</option><option value="violet">بنفسجي</option><option value="black">أسود وذهبي</option><option value="white">أبيض</option><option value="sunset">غروب</option><option value="mint">نعناعي</option><option value="coffee">قهوة</option><option value="sky">سماوي</option><option value="ruby">ياقوتي</option><option value="sand">رملي</option><option value="neon">نيون</option><option value="silver">فضي</option><option value="husband">ثيم زوجي (كحلي وذهبي)</option></select></label>
+<label>شكل الموقع<select name="layout"><option value="list">قائمة</option><option value="grid">مربعات</option><option value="pills">أزرار دائرية</option></select></label>
+<label>تأثير الزجاج<select name="glass"><option value="">مقفول</option><option value="on">مشغّل</option></select></label>
+<label>درجة تغبيش الزجاج<select name="blur"><option value="16px">متوسط</option><option value="6px">خفيف</option><option value="30px">قوي</option></select></label>
+<label>شكل الأيقونات<select name="icon"><option value="circle">دايرة</option><option value="rounded">مربع بحواف ناعمة</option><option value="square">مربع</option><option value="diamond">معين</option><option value="hex">سداسي</option><option value="leaf">ورقة شجر</option><option value="drop">قطرة</option></select></label>
+<label>لون الأيقونات<select name="icolor"><option value="">لون كل تطبيق</option><option value="theme">لون الثيم</option><option value="#1d4ed8">أزرق</option><option value="#b91c1c">أحمر</option><option value="#166534">أخضر</option><option value="#6d28d9">بنفسجي</option><option value="#be185d">وردي</option><option value="#111827">أسود</option></select></label>
+<label>حجم البانر<select name="bsize"><option value="m">متوسط</option><option value="s">صغير</option><option value="l">كبير</option></select></label>
+<label>حركة نص البانر<select name="bmove"><option value="">ثابت</option><option value="move">متحرك</option></select></label>
+<label>لون البانر<select name="bcolor"><option value="">لون الثيم</option><option value="#1d4ed8">أزرق</option><option value="#b91c1c">أحمر</option><option value="#166534">أخضر</option><option value="#6d28d9">بنفسجي</option><option value="#111827">أسود</option></select></label>
+<label id="uploadbox" hidden>صورة البانر<input type="file" id="file" accept="image/*"></label>
+<button type="button" id="noimg">إزالة صورة البانر</button>
+<input type="hidden" name="bimg">
+<label>خلفية الموقع<select name="wall"><option value="">عادية</option><option value="grad">تدرّج</option><option value="dots">نقط</option><option value="lines">خطوط</option><option value="grid">مربعات</option><option value="lights">أنوار ناعمة</option><option value="photo">صورتي</option></select></label>
+<label id="wbox" hidden>صورة الخلفية<input type="file" id="wfile" accept="image/*"></label>
+<input type="hidden" name="wimg">
+<label id="pbox" hidden>صورة البروفيل<input type="file" id="pfile" accept="image/*"></label>
+<button type="button" id="nopic">إزالة صورة البروفيل</button>
+<input type="hidden" name="pimg">
+<label>شكل الصورة<select name="pshape"><option value="">دايرة</option><option value="rounded">مربع بحواف ناعمة</option><option value="square">مربع</option></select></label>
+<label>حجم الصورة<select name="psize"><option value="">متوسط</option><option value="small">صغير</option><option value="big">كبير</option></select></label>
+<label>إطار الصورة<select name="pframe"><option value="">عادي</option><option value="theme">لون الثيم</option><option value="gold">ذهبي</option><option value="story">ملوّن زي الستوري</option></select></label>
+<p><button>حفظ</button></p>
+<h2>كارت NFC</h2>
+<p>الصق رابط صفحتك في خانة «رابط المشاركة»، انسخه، ثم اكتبه على الكارت بتطبيق NFC Tools (اختر Write ثم URL).</p>
+<button type="button" id="copy">نسخ رابط المشاركة</button>
+</form>
+</main>
+<script>
+const F=[['name','الاسم'],['bio','نبذة عنك'],['banner','نص البانر'],['phone','رقم الموبايل'],['whatsapp','واتساب (بكود الدولة، مثال 2010…)'],['email','الإيميل'],['facebook','رابط فيسبوك'],['instagram','رابط إنستجرام'],['tiktok','رابط تيك توك'],['youtube','رابط يوتيوب'],['x','رابط X'],['share','رابط المشاركة (لكارت NFC)']];
+const $=id=>document.getElementById(id),form=$('form');
+F.forEach(([k,t])=>{const l=document.createElement('label');l.textContent=t;const i=document.createElement('input');i.name=k;l.append(i);$('fields').append(l)});
+let data={},ref=null;
+function render(d){
+  document.body.dataset.t=d.theme||'nile';
+  document.body.classList.toggle('glass',d.glass==='on');
+  document.body.style.setProperty('--blur',d.blur||'16px');
+  const mix='color-mix(in srgb,var(--ac) 30%,transparent)',bs=document.body.style;
+  const W={grad:['linear-gradient(160deg,'+mix+',var(--bg) 60%,'+mix+')','auto'],dots:['radial-gradient('+mix+' 2px,transparent 3px)','22px 22px'],lines:['repeating-linear-gradient(45deg,'+mix+' 0 2px,transparent 2px 16px)','auto'],grid:['linear-gradient('+mix+' 1px,transparent 1px),linear-gradient(90deg,'+mix+' 1px,transparent 1px)','28px 28px'],lights:['radial-gradient(circle at 0 10%,'+mix+',transparent 50%),radial-gradient(circle at 100% 70%,'+mix+',transparent 55%)','auto']};
+  let w=W[d.wall];
+  if(d.wall==='photo'&&/^[\w-]+$/.test(d.wimg||''))w=['linear-gradient(color-mix(in srgb,var(--bg) 55%,transparent),color-mix(in srgb,var(--bg) 55%,transparent)),url("/_blob/'+d.wimg+'")','cover'];
+  bs.backgroundImage=w?w[0]:'';bs.backgroundSize=w?w[1]:'';bs.backgroundAttachment=w?'fixed':'';
+  const b=$('banner'),sp=document.createElement('span');
+  sp.textContent=d.banner||'أهلًا بيك في صفحتي';b.textContent='';b.append(sp);
+  const img=/^[\w-]+$/.test(d.bimg||'');
+  b.className=[d.bsize||'m',d.bmove,img?'img':''].join(' ');
+  b.style.backgroundColor=d.bcolor||'';b.style.color=d.bcolor&&!img?'#fff':'';
+  b.style.setProperty('--img',img?'url("/_blob/'+d.bimg+'")':'none');
+  const av=$('avatar'),has=/^[\w-]+$/.test(d.pimg||'');
+  av.hidden=!has;av.className=[d.pshape,d.psize,d.pframe].join(' ');if(has)av.src='/_blob/'+d.pimg;else av.removeAttribute('src');
+  $('vname').textContent=d.name||'اسمك هنا';
+  $('vbio').textContent=d.bio||'';
+  const box=$('links');box.className=d.layout||'list';box.textContent='';
+  const add=(t,u,c)=>{const a=document.createElement('a'),ic=document.createElement('span');ic.className='ic '+(d.icon||'circle');ic.textContent=c;const col=!d.icolor||d.icolor==='brand'?({'📞':'#16a34a','💬':'#25d366','✉':'#ea4335',f:'#1877f2','📷':'linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)','♪':'#010101','▶':'#ff0000',X:'#000'})[c]:d.icolor==='theme'?'':d.icolor;if(col){ic.style.background=col;ic.style.color='#fff'}ic.setAttribute('aria-hidden','true');const P={'📞':'<path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/>','💬':'<path d="M21 12a9 9 0 0 1-13 8l-5 1 1.500-4.500A9 9 0 1 1 21 12"/>','✉':'<path d="M3 5h18v14H3zM3 6l9 7 9-7"/>','📷':'<path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.500"/>','♪':'<path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/>','▶':'<path d="M8 5l11 7-11 7z"/>'};if(P[c])ic.innerHTML='<svg viewBox="0 0 24 24">'+P[c]+'</svg>';a.append(ic,t);a.href=u;a.target='_blank';a.rel='noopener';box.append(a)};
+  if(d.phone)add('اتصل بي: '+d.phone,'tel:'+d.phone.replace(/[^\d+]/g,''),'📞');
+  if(d.whatsapp)add('واتساب','https://wa.me/'+d.whatsapp.replace(/\D/g,''),'💬');
+  if(d.email)add('الإيميل','mailto:'+d.email.trim(),'✉');
+  [['facebook','فيسبوك','f'],['instagram','إنستجرام','📷'],['tiktok','تيك توك','♪'],['youtube','يوتيوب','▶'],['x','X','X']].forEach(([k,t,c])=>{
+    let u=(d[k]||'').trim();if(!u)return;
+    if(!/^https:\/\//i.test(u))u='https://'+u.replace(/^http:\/\//i,'');
+    add(t,u,c);
+  });
+}
+const values=()=>Object.fromEntries(new FormData(form));
+form.addEventListener('input',()=>render(values()));
+$('edit').onclick=()=>{
+  form.hidden=!form.hidden;
+  [...form.elements].forEach(e=>{if(e.name)e.value=data[e.name]||(e.name==='theme'?'nile':e.name==='layout'?'list':e.name==='icon'?'circle':e.name==='bsize'?'m':e.name==='blur'?'16px':'')});
+  render(data);
+};
+form.onsubmit=async e=>{
+  e.preventDefault();$('status').textContent='جاري الحفظ…';
+  try{const v=values();await ref.set(v);data=v;$('status').textContent='تم الحفظ';}
+  catch(err){$('status').textContent='لم يتم الحفظ. تأكد من الإنترنت ومن دخولك بحسابك، ثم حاول مرة أخرى.';}
+};
+$('copy').onclick=async()=>{
+  const i=form.elements.share;
+  try{await navigator.clipboard.writeText(i.value);$('status').textContent=i.value?'تم نسخ الرابط':'الصق الرابط أولًا';}
+  catch(e){i.select();$('status').textContent='انسخ الرابط المحدد يدويًا';}
+};
+$('noimg').onclick=()=>{form.elements.bimg.value='';$('file').value='';render(values())};
+let assets=null;
+$('file').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;$('status').textContent='جاري رفع الصورة…';
+  try{const a=await assets.upload(f);form.elements.bimg.value=a.id;render(values());$('status').textContent='اترفعت. دوس حفظ.';}
+  catch(err){$('status').textContent='الصورة مترفعتش. جرّب صورة JPG أو PNG أصغر.';}
+};
+$('nopic').onclick=()=>{form.elements.pimg.value='';$('pfile').value='';render(values())};
+$('pfile').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;$('status').textContent='جاري رفع الصورة…';
+  try{const a=await assets.upload(f);form.elements.pimg.value=a.id;render(values());$('status').textContent='اترفعت. دوس حفظ.';}
+  catch(err){$('status').textContent='الصورة مترفعتش. جرّب صورة JPG أو PNG أصغر.';}
+};
+$('wfile').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;$('status').textContent='جاري رفع الصورة…';
+  try{const a=await assets.upload(f);form.elements.wimg.value=a.id;form.elements.wall.value='photo';render(values());$('status').textContent='اترفعت. دوس حفظ.';}
+  catch(err){$('status').textContent='الصورة مترفعتش. جرّب صورة JPG أو PNG أصغر.';}
+};
+render(data);
+(async()=>{
+  try{
+    const db=window.claude&&await claude.use('db');
+    if(!db){$('status').textContent='سجّل الدخول بحساب Claude لعرض البيانات.';return}
+    ref=db.doc('profile/main');
+    const s=await ref.get();
+    data=s.exists?{...s.data()}:{};render(data);$('status').textContent='';
+    const user=await claude.use('user');
+    if(user&&await user.isOwner()){$('edit').hidden=false;assets=await claude.use('assets');$('uploadbox').hidden=$('pbox').hidden=$('wbox').hidden=!assets;}
+  }catch(e){$('status').textContent='تعذر تحميل البيانات. أعد فتح الصفحة.'}
+})();
+</script>
+</body>
+</html>
